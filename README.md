@@ -2,7 +2,7 @@
 
 A third-person zombie shooter for the browser, set in a flooded Mumbai. Fight through 15 waves in 5 districts, from Bandra Reclamation to the Gateway of India, and get 31 passengers to the last ferry.
 
-**Play:** https://datmihir.github.io/dead-tide/
+**Play:** [https://datmihir.github.io/dead-tide/](https://dead-tide-mumbai.valiantplover64.chatgpt.site/)
 
 Needs a computer with a keyboard and mouse. It does not support phones.
 
